@@ -6,8 +6,7 @@
 logs/
 
 # Scratch (not part of the app)
-# (debug screenshots like sadandy.png; the app icon is .ico and IS committed)
-resume.txt
+# Debug screenshots. The app icon is .ico and IS committed.
 *.png
 
 # OS / editor cruft
